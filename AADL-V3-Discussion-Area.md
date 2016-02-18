@@ -10,4 +10,6 @@ The following topics are on the agenda for AADL V3
 * Property sublanguage revision (to come)
 * Unification of type systems in property language, constraint language, data annex (to come)
 
-Smaller items are tracked at [AADL V3 Issues](https://github.com/saeaadl/aadlv3/issues)
+Smaller items are tracked at [AADL V3 Issues](https://github.com/saeaadl/aadlv3/issues).
+
+Note that some issues have been accelerated as [AADL V2.1 errata](https://github.com/saeaadl/aadlv2.1/issues). They include virtual bus access connections, incomplete end-to-end flows, connections between subcomponents reaching into nested feature groups.
