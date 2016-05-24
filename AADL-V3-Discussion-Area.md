@@ -10,7 +10,7 @@ The following topics are on the agenda for AADL V3
 * Property sublanguage revision (to come)
 * Unification of type systems in property language, constraint language, data annex (to come)
 
-May 2016 presentations on the active topics can be found at {May 2016 Meeting] (https://github.com/saeaadl/aadlv3/tree/master/SAEAADLV3/May2016Presentations)
+May 2016 presentations on the active topics can be found at [May 2016 Meeting] (https://github.com/saeaadl/aadlv3/tree/master/SAEAADLV3/May2016Presentations)
 
 Smaller items are tracked at [AADL V3 Issues](https://github.com/saeaadl/aadlv3/issues).
 
